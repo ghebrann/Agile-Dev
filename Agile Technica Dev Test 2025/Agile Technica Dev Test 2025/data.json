@@ -1,0 +1,29 @@
+{
+  "companies": [
+    {
+      "name": "Company A",
+      "domain": "Retail"
+    },
+    {
+      "name": "Company B",
+      "domain": "Finance"
+    }
+  ],
+  "employees": [
+    {
+      "name": "EMP-001",
+      "full_name": "John Doe",
+      "company": "Company A"
+    },
+    {
+      "name": "EMP-002",
+      "full_name": "Jane Smith",
+      "company": "Company B"
+    },
+    {
+      "name": "EMP-003",
+      "full_name": "Alice Johnson",
+      "company": "Company A"
+    }
+  ]
+}
